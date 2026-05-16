@@ -1,0 +1,40 @@
+/* Custom Styles for Royal Spice */
+
+.hero {
+  background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.7)), 
+              url('https://via.placeholder.com/1920x800/8B0000/fff?text=Restaurant+Interior') center/cover no-repeat;
+  height: 90vh;
+  min-height: 500px;
+}
+
+.navbar {
+  box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+}
+
+.card {
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2) !important;
+}
+
+.btn {
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+}
+
+footer {
+  background-color: #1a1a1a;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero {
+    height: 70vh;
+  }
+}
